@@ -25,7 +25,9 @@ jobs:
 
       - name: Install dependencies
         working-directory: app
-        run: npm install --legacy-peer-deps
+        run: |
+          npm install --legacy-peer-deps
+          npm install --legacy-peer-deps react-is@19
 
       - name: Build web app
         working-directory: app
